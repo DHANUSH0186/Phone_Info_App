@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">miniproject4</string>
+    <string name="battery_percentage">Battery Percentage</string>
+    <string name="na">N/A</string>
+    <string name="battery_temperature">Battery Temperature</string>
+    <string name="battery_cycle">Battery Cycle</string>
+    <string name="battery_type">Battery Type</string>
+    <string name="charging_discharging_voltage">Charging/Discharging Voltage</string>
+    <string name="time_remaining_to_shutdown">Time Remaining to Shutdown</string>
+    <string name="view_battery_usage">View Battery Usage</string>
+</resources>

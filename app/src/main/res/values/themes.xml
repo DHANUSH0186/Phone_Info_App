@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.Miniproject4" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Forcing a light theme to prevent auto-dark mode -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/app_background</item>
+    </style>
+</resources>

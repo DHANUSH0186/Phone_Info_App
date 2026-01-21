@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#E3F2FD</color> <!-- Light Blueish -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="icon_tint">#4285F4</color>
+    <color name="accent_color">#4285F4</color>
+
+    <!-- Colors for the button that were accidentally deleted -->
+    <color name="button_background">#D1C4E9</color> <!-- Light Purple -->
+    <color name="button_text">#311B92</color>     <!-- Dark Purple -->
+
+    <!-- Gradient Colors that were accidentally deleted and are breaking the build -->
+    <color name="gradient_start">#E3F2FD</color>
+    <color name="gradient_end">#BBDEFB</color>
+</resources>
